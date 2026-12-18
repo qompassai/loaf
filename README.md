@@ -1,10 +1,10 @@
-# Loaf
+# Loaph
 
-![The Loaf mascot — a tiger in a perfect cat loaf](assets/loaf-mascot.png)
+![The Loaph mascot — a tiger in a perfect cat loaf](assets/loaph-mascot.png)
 
 **Efficient laziness, held to the highest standard.**
 
-Loaf is a Rust framework built from the two contracts in the Qompass AI
+Loaph is a Rust framework built from the two contracts in the Qompass AI
 estate that have already passed the rule of three:
 
 1. **The MCP server lifecycle** — how an estate MCP server starts,
@@ -16,16 +16,16 @@ estate that have already passed the rule of three:
 The doctrine is lazy on purpose. A tiger in a perfect cat loaf —
 paws tucked, tail invisible, maximum predator at minimum motion — is
 not doing nothing; it has arranged itself so that nothing needs doing.
-Loaf does the boring, footgun-shaped work once, correctly, so nobody
+Loaph does the boring, footgun-shaped work once, correctly, so nobody
 re-derives it per project: the wrong thing should be inexpressible,
 and the right thing should be the path of least resistance.
 
 ## The name
 
-Most people are lazy, and most frameworks pretend otherwise. Loaf
+Most people are lazy, and most frameworks pretend otherwise. Loaph
 acknowledges it and designs for it: hold the standard so high, and
 make the safe path so easy, that laziness and correctness stop being
-opposites. The mascot is the smug anime tiger-loaf above — he has
+opposites. The mascot is the smug anime tiger-loaph above — he has
 seen your footgun, and he is not moving; the framework handles it.
 
 ## Status
@@ -39,11 +39,12 @@ payload. See [DESIGN.md](DESIGN.md).
 
 ## A note on crates.io
 
-The framework is **Loaf**. The `loaf` crate on crates.io is an
+The framework is **Loaph**. The `loaf` crate on crates.io is an
 unrelated, dormant project and has nothing to do with this framework.
-Loaf's facade crate is planned to publish as
-[`loafer`](https://crates.io/crates/loafer) (name verified available
-2026-12-16; not yet published).
+Loaph's facade crate is planned to publish as
+[`tigerloaph`](https://crates.io/crates/tigerloaph) (the names `loaph`
+and `tigerloaph` were verified available on crates.io 2026-12-18; not
+yet published).
 
 ## Licence
 
